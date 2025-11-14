@@ -1,0 +1,14 @@
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\bin\Debug\net8.0\MeetingApp.exe
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\bin\Debug\net8.0\MeetingApp.deps.json
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\bin\Debug\net8.0\MeetingApp.runtimeconfig.json
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\bin\Debug\net8.0\MeetingApp.dll
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\bin\Debug\net8.0\MeetingApp.pdb
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.AssemblyInfoInputs.cache
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.AssemblyInfo.cs
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.csproj.CoreCompileInputs.cache
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.dll
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\refint\MeetingApp.dll
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.pdb
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\MeetingApp.genruntimeconfig.cache
+C:\Users\II Novbe\source\repos\MeetingApp\MeetingApp\obj\Debug\net8.0\ref\MeetingApp.dll
